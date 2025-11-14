@@ -1,0 +1,39 @@
+/* Write your CSS here */
+.liCon {
+  list-style-type: none;
+  margin-top: 16px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.para {
+  font-size: 16px;
+  font-family: 'Roboto';
+  color: #475569;
+  margin: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .para {
+    font-size: 20px;
+  }
+}
+
+.but {
+  background-color: transparent;
+  cursor: pointer;
+  outline: none;
+  border: none;
+}
+
+.imagee {
+  height: 16px;
+  width: 16px;
+}
+
+@media screen and (min-width: 768px) {
+  .imagee {
+    height: 24px;
+    width: 24px;
+  }
+}
